@@ -5,7 +5,7 @@ import { readFileSync } from "node:fs";
 const root = new URL("../", import.meta.url);
 const manifest = JSON.parse(readFileSync(new URL("package.json", root), "utf8"));
 const lock = JSON.parse(readFileSync(new URL("package-lock.json", root), "utf8"));
-const version = "1.3.0-fork.1";
+const version = "1.10.0-fork.1";
 const release = "https://github.com/chenhaoxiang/pi/releases/download/v" + version + "/";
 
 test("development SDK stays on the exact maintained Pi release without runtime copies", () => {

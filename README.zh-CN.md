@@ -4,15 +4,15 @@
 
 - `main`：我们的整合与发布主线
 - `upstream-main`：社区 `main` 的只读镜像，不是安装来源
-- 当前维护版：`0.48.0-fork.2`；上一可安装维护版为 `0.48.0-fork.1`。
-- 社区基线：社区稳定版 `0.48.0`，提交 `896d75bec55e316726db287a870eb166c4e3f40c`。
+- 当前维护版：`0.49.0-fork.1`；上一可安装维护版为 `0.48.0-fork.5`。
+- 社区基线：社区 `v0.49.0` 及后续 8 个修复提交（`6c61f34733305c11d36a37fd0201cd5f11222060`）。
 
 ## 安装
 
 对应 GitHub Release/tag 发布完成后，使用固定版本：
 
 ```bash
-pi install git:github.com/chenhaoxiang/pi-web-access@v0.48.0-fork.2
+pi install git:github.com/chenhaoxiang/pi-web-access@v0.49.0-fork.1
 ```
 
 如需跟随维护主线：
