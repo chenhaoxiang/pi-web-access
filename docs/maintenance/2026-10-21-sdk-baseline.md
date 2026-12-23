@@ -1,8 +1,8 @@
 ---
 doc_type: runbook
 project: pi-web-access
-status: active
-truth_mode: maintained
+status: archived
+truth_mode: historical
 created: 2026-10-21
 verified: 2026-10-21
 verification_scope: pinned SDK source, provider-free local validation and explicit delivery boundaries
