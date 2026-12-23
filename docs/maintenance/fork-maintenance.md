@@ -7,7 +7,7 @@ release: 0.49.0-fork.1
 status: active
 truth_mode: maintained
 created: 2026-10-15
-verified: 2026-10-15
+verified: 2026-12-23
 verified_by: manual
 owner: chx
 ---

@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.49.0-fork.1] - 2026-12-23
+
+- Integrate community `v0.49.0` (`33ee356`) plus 8 post-release main fixes through `6c61f34733305c11d36a37fd0201cd5f11222060` (`linkedom` `0.18.15` clearing `css-what` advisories, keyless Exa rate-limit pacing, AnySearch null-snippet tolerance, config-defined fetch readers, local PDF extraction, pre-install session-resume tool activation `#771`, and dropping the 5 MB demo video from package files).
+- Retain fork search-routing diagnostics, Exa → AnySearch empty fallback, blank-model normalization, private package identity, and release/install safeguards.
+- Align development-only Pi SDK pins (`devDependencies` and `@earendil-works/*` `overrides`) to released `chenhaoxiang/pi` `v1.10.0-fork.1` without polluting runtime dependencies or peer boundaries.
+
 ## [0.48.0-fork.4] - 2026-11-27
 
 - Sync the community post-0.48 fixes through `4427fb2`, including browser-cookie consent, retrieval-only mode, custom providers, proxy credential files, cache-backed fetched pages, Firecrawl error-page rejection and GitHub rate-limit diagnostics.

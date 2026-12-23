@@ -16,7 +16,7 @@ test("development SDK stays on the exact maintained Pi release without runtime c
     assert.ok(manifest.peerDependencies[name]);
     assert.equal(lock.packages[""].devDependencies[name], source);
   }
-  const sdk = Object.entries(lock.packages).filter(([key]) => /node_modules\/@earendil-works\/pi-[^/]+$/.test(key));
+  const sdk = Object.entries(lock.packages).filter(([key]) => /node_modules\/@earendil-works\/[^/]+$/.test(key));
   assert.ok(sdk.length >= direct.length);
   for (const [key, dependency] of sdk) {
     assert.equal(dependency.version, version, key);
